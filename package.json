@@ -4,8 +4,8 @@
   "description": "to check flutter",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js",
     "rebuild": "npm rebuild bcrypt --build-from-source"
   },
   "author": "Emmy",
